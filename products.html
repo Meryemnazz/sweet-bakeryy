@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse Sweet Bakery's cakes, pastries, cookies and bread.">
+  <title>Products | Sweet Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo">Sweet<span>Bakery</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+      <label for="nav-toggle" class="nav-burger">&#9776;</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Our menu</span>
+        <h1>Sweet things, made fresh</h1>
+        <p>Pick a category or browse everything. Order in store or contact us for custom cakes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="cakes">Cakes</button>
+          <button class="filter-btn" data-filter="pastries">Pastries</button>
+          <button class="filter-btn" data-filter="cookies">Cookies</button>
+          <button class="filter-btn" data-filter="bread">Bread</button>
+        </div>
+
+        <div class="grid grid-3" id="product-grid">
+
+          <article class="card product" data-category="cakes">
+            <div class="product-img" role="img" aria-label="Strawberry cake">🍰</div>
+            <div class="product-body">
+              <span class="tag">Cakes</span>
+              <h3>Strawberry Cream Cake</h3>
+              <p>Vanilla sponge layered with fresh strawberries and light whipped cream.</p>
+              <div class="product-foot"><span class="price">₺180</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+          <article class="card product" data-category="cakes">
+            <div class="product-img" role="img" aria-label="Chocolate cake">🎂</div>
+            <div class="product-body">
+              <span class="tag">Cakes</span>
+              <h3>Triple Chocolate Cake</h3>
+              <p>Rich dark chocolate sponge with silky ganache and chocolate curls.</p>
+              <div class="product-foot"><span class="price">₺210</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+          <article class="card product" data-category="cakes">
+            <div class="product-img" role="img" aria-label="Cupcake">🧁</div>
+            <div class="product-body">
+              <span class="tag">Cakes</span>
+              <h3>Rose Cupcake</h3>
+              <p>Soft vanilla cupcake topped with rose-scented pink buttercream.</p>
+              <div class="product-foot"><span class="price">₺55</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+          <article class="card product" data-category="pastries">
+            <div class="product-img" role="img" aria-label="Croissant">🥐</div>
+            <div class="product-body">
+              <span class="tag">Pastries</span>
+              <h3>Butter Croissant</h3>
+              <p>Golden, flaky layers made with real French-style butter.</p>
+              <div class="product-foot"><span class="price">₺45</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+          <article class="card product" data-category="pastries">
+            <div class="product-img" role="img" aria-label="Pie">🥧</div>
+            <div class="product-body">
+              <span class="tag">Pastries</span>
+              <h3>Apple Cinnamon Pie</h3>
+              <p>Warm spiced apples in a buttery, crumbly crust.</p>
+              <div class="product-foot"><span class="price">₺95</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+          <article class="card product" data-category="pastries">
+            <div class="product-img" role="img" aria-label="Donut">🍩</div>
+            <div class="product-body">
+              <span class="tag">Pastries</span>
+              <h3>Pink Glazed Donut</h3>
+              <p>Fluffy donut with strawberry glaze and rainbow sprinkles.</p>
+              <div class="product-foot"><span class="price">₺40</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+          <article class="card product" data-category="cookies">
+            <div class="product-img" role="img" aria-label="Cookie">🍪</div>
+            <div class="product-body">
+              <span class="tag">Cookies</span>
+              <h3>Choco Chip Cookies</h3>
+              <p>Crispy edges, chewy centres and generous chocolate chunks (box of 4).</p>
+              <div class="product-foot"><span class="price">₺35</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+          <article class="card product" data-category="cookies">
+            <div class="product-img" role="img" aria-label="Macarons">🍬</div>
+            <div class="product-body">
+              <span class="tag">Cookies</span>
+              <h3>Macaron Box</h3>
+              <p>Six pastel macarons in rose, vanilla, pistachio and raspberry.</p>
+              <div class="product-foot"><span class="price">₺120</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+          <article class="card product" data-category="bread">
+            <div class="product-img" role="img" aria-label="Sourdough bread">🍞</div>
+            <div class="product-body">
+              <span class="tag">Bread</span>
+              <h3>Country Sourdough</h3>
+              <p>Slow-fermented loaf with a crackly crust and soft, tangy crumb.</p>
+              <div class="product-foot"><span class="price">₺70</span><a href="contact.html" class="btn btn-sm">Order</a></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="color:var(--white)">Sweet<span>Bakery</span></a>
+          <p>Freshly baked cakes, pastries and cookies, made with love every day.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Opening Hours</h3>
+          <ul>
+            <li>Mon – Fri: 07:00 – 20:00</li>
+            <li>Saturday: 08:00 – 21:00</li>
+            <li>Sunday: 08:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Sweet Bakery. Created by Sahra Nehir Koç &amp; Meryem Naz Yayla.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple category filter
+    var buttons = document.querySelectorAll('.filter-btn');
+    var items = document.querySelectorAll('#product-grid .product');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        buttons.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var f = btn.dataset.filter;
+        items.forEach(function (item) {
+          item.style.display = (f === 'all' || item.dataset.category === f) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
