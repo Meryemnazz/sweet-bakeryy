@@ -4,146 +4,117 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products | Sweet Bakery</title>
-  <meta name="description" content="Cakes, pastries, cookies and bread from Sweet Bakery, baked fresh every morning.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%81%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-
   <header class="site-header">
-    <div class="bar">
-      <a class="brand" href="index.html">Sweet Bakery</a>
-      <nav class="main-nav" id="main-nav" aria-label="Main">
-        <a href="index.html">Home</a>
-        <a href="products.html" aria-current="page">Products</a>
-        <a href="contact.html">Contact</a>
+    <div class="wrap bar">
+      <a class="logo" href="index.html">Sweet<span>Bakery</span></a>
+      <nav aria-label="Main">
+        <ul><li><a href="index.html">Home</a></li><li><a href="products.html" class="active" aria-current="page">Products</a></li><li><a href="contact.html">Contact</a></li><li><a href="cart.html">Cart <span class="badge" id="cart-count" hidden>0</span></a></li></ul>
       </nav>
-      <a class="cart-link sb-nav-cart" href="cart.html">Cart <span class="sb-count" hidden>0</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">&#9776;</button>
     </div>
   </header>
-  <div class="awning" aria-hidden="true"></div>
-
-  <main id="main" class="wrap page">
-    <h1>Sweet things, made fresh</h1>
-    <p class="lead">Pick what you like and add it to your cart. Everything is baked this morning.</p>
-
-    <div class="filters" role="group" aria-label="Filter products">
-      <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
-      <button class="filter" type="button" data-filter="cakes" aria-pressed="false">Cakes</button>
-      <button class="filter" type="button" data-filter="pastries" aria-pressed="false">Pastries</button>
-      <button class="filter" type="button" data-filter="cookies" aria-pressed="false">Cookies</button>
-      <button class="filter" type="button" data-filter="bread" aria-pressed="false">Bread</button>
-    </div>
-    <p id="filter-status" class="sr-only" role="status" aria-live="polite"></p>
-
-    <div class="products-grid">
-      <article class="product" data-category="cakes">
-        <div class="plate" aria-hidden="true">🍰</div>
-        <div class="product-body">
-          <h3>Strawberry Cream Cake</h3>
-          <p>Vanilla sponge with fresh strawberries and whipped cream.</p>
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow center">Our Menu</p>
+        <h1>Fresh from the oven</h1>
+        <p class="sub">Choose your treats. Adding an item takes you to your cart.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap">
+        <div class="grid g4">
+        <article class="card product">
+          <div class="pic" aria-hidden="true">🍰</div>
+          <div class="info">
+            <h3>Strawberry Cake</h3>
+            <p>Vanilla sponge, fresh strawberries and whipped cream.</p>
+            <div class="buy"><span class="price">&#8378;180</span><button type="button" class="btn small" data-add data-id="strawberry-cake" data-emoji="🍰" data-name="Strawberry Cake" data-price="180">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="pic" aria-hidden="true">🥐</div>
+          <div class="info">
+            <h3>Butter Croissant</h3>
+            <p>Flaky, golden layers baked fresh each morning.</p>
+            <div class="buy"><span class="price">&#8378;45</span><button type="button" class="btn small" data-add data-id="butter-croissant" data-emoji="🥐" data-name="Butter Croissant" data-price="45">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="pic" aria-hidden="true">🍪</div>
+          <div class="info">
+            <h3>Choco Chip Cookies</h3>
+            <p>Crispy edges, soft centres and big chocolate chunks.</p>
+            <div class="buy"><span class="price">&#8378;35</span><button type="button" class="btn small" data-add data-id="choco-chip-cookies" data-emoji="🍪" data-name="Choco Chip Cookies" data-price="35">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="pic" aria-hidden="true">🧁</div>
+          <div class="info">
+            <h3>Rose Cupcake</h3>
+            <p>Soft vanilla cupcake with rose buttercream frosting.</p>
+            <div class="buy"><span class="price">&#8378;55</span><button type="button" class="btn small" data-add data-id="rose-cupcake" data-emoji="🧁" data-name="Rose Cupcake" data-price="55">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="pic" aria-hidden="true">🍞</div>
+          <div class="info">
+            <h3>Sourdough Bread</h3>
+            <p>Slow-fermented with a crunchy golden crust.</p>
+            <div class="buy"><span class="price">&#8378;70</span><button type="button" class="btn small" data-add data-id="sourdough-bread" data-emoji="🍞" data-name="Sourdough Bread" data-price="70">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="pic" aria-hidden="true">🍩</div>
+          <div class="info">
+            <h3>Pink Donut</h3>
+            <p>Fluffy donut with strawberry glaze and sprinkles.</p>
+            <div class="buy"><span class="price">&#8378;40</span><button type="button" class="btn small" data-add data-id="pink-donut" data-emoji="🍩" data-name="Pink Donut" data-price="40">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="pic" aria-hidden="true">🎂</div>
+          <div class="info">
+            <h3>Birthday Cake</h3>
+            <p>Layered cake with fresh cream, serves 8. Order a day ahead.</p>
+            <div class="buy"><span class="price">&#8378;750</span><button type="button" class="btn small" data-add data-id="birthday-cake" data-emoji="🎂" data-name="Birthday Cake" data-price="750">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="pic" aria-hidden="true">🥮</div>
+          <div class="info">
+            <h3>Almond Macarons</h3>
+            <p>Box of 6 pastel macarons with almond cream.</p>
+            <div class="buy"><span class="price">&#8378;120</span><button type="button" class="btn small" data-add data-id="almond-macarons" data-emoji="🥮" data-name="Almond Macarons" data-price="120">Add to cart</button></div>
+          </div>
+        </article>
         </div>
-        <div class="product-foot"><span class="price">₺180</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-      <article class="product" data-category="cakes">
-        <div class="plate" aria-hidden="true">🎂</div>
-        <div class="product-body">
-          <h3>Triple Chocolate Cake</h3>
-          <p>Dark chocolate sponge with ganache and chocolate curls.</p>
-        </div>
-        <div class="product-foot"><span class="price">₺210</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-      <article class="product" data-category="cakes">
-        <div class="plate" aria-hidden="true">🧁</div>
-        <div class="product-body">
-          <h3>Rose Cupcake</h3>
-          <p>Vanilla cupcake with rose-flavoured pink frosting.</p>
-        </div>
-        <div class="product-foot"><span class="price">₺55</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-      <article class="product" data-category="pastries">
-        <div class="plate" aria-hidden="true">🥐</div>
-        <div class="product-body">
-          <h3>Butter Croissant</h3>
-          <p>Flaky layers made with French-style butter.</p>
-        </div>
-        <div class="product-foot"><span class="price">₺45</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-      <article class="product" data-category="pastries">
-        <div class="plate" aria-hidden="true">🥧</div>
-        <div class="product-body">
-          <h3>Apple Cinnamon Pie</h3>
-          <p>Spiced apples in a crumbly buttery crust.</p>
-        </div>
-        <div class="product-foot"><span class="price">₺95</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-      <article class="product" data-category="pastries">
-        <div class="plate" aria-hidden="true">🍩</div>
-        <div class="product-body">
-          <h3>Pink Glazed Donut</h3>
-          <p>Fluffy donut with strawberry glaze and sprinkles.</p>
-        </div>
-        <div class="product-foot"><span class="price">₺40</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-      <article class="product" data-category="cookies">
-        <div class="plate" aria-hidden="true">🍪</div>
-        <div class="product-body">
-          <h3>Choco Chip Cookies</h3>
-          <p>A box of 4 cookies with big chocolate chunks.</p>
-        </div>
-        <div class="product-foot"><span class="price">₺35</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-      <article class="product" data-category="cookies">
-        <div class="plate" aria-hidden="true">🍬</div>
-        <div class="product-body">
-          <h3>Macaron Box</h3>
-          <p>Six macarons in rose, vanilla, pistachio and raspberry.</p>
-        </div>
-        <div class="product-foot"><span class="price">₺120</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-      <article class="product" data-category="bread">
-        <div class="plate" aria-hidden="true">🍞</div>
-        <div class="product-body">
-          <h3>Country Sourdough</h3>
-          <p>Slow-fermented loaf with a crisp crust.</p>
-        </div>
-        <div class="product-foot"><span class="price">₺70</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
-      </article>
-    </div>
+      </div>
+    </section>
   </main>
-
   <footer class="site-footer">
-    <div class="footer-grid">
+    <div class="wrap foot-grid">
       <div>
-        <p class="footer-brand">Sweet Bakery</p>
+        <a class="logo" href="index.html">Sweet<span>Bakery</span></a>
         <p>Freshly baked cakes, pastries and cookies, made with love every day.</p>
+        <p><a class="ig" href="https://www.instagram.com/sweetbakery.nazandnehir/" target="_blank" rel="noopener">Instagram: @sweetbakery.nazandnehir</a></p>
       </div>
       <div>
-        <h2>Pages</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="products.html">Products</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="cart.html">Cart</a></li>
-        </ul>
+        <h4>Pages</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="cart.html">Cart</a></li><li><a href="contact.html">Contact</a></li></ul>
       </div>
       <div>
-        <h2>Opening hours</h2>
-        <dl class="hours">
-          <div><dt>Mon – Fri</dt><dd>07:00 – 20:00</dd></div>
-          <div><dt>Saturday</dt><dd>08:00 – 21:00</dd></div>
-          <div><dt>Sunday</dt><dd>08:00 – 18:00</dd></div>
-        </dl>
+        <h4>Opening Hours</h4>
+        <ul><li>Mon &ndash; Fri: 07:00 &ndash; 20:00</li><li>Saturday: 08:00 &ndash; 21:00</li><li>Sunday: 08:00 &ndash; 18:00</li></ul>
       </div>
     </div>
-    <p class="copyright">© 2026 Sweet Bakery. Created by Sahra Nehir Koç &amp; Meryem Naz Yayla.</p>
+    <p class="copy">&copy; 2026 Sweet Bakery. Created by Sahra Nehir Koç &amp; Meryem Naz Yayla</p>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>

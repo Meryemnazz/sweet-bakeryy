@@ -4,102 +4,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Sweet Bakery</title>
-  <meta name="description" content="Visit Sweet Bakery in Kadıköy, Istanbul, or send us a message about custom cakes, catering and events.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%81%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-
   <header class="site-header">
-    <div class="bar">
-      <a class="brand" href="index.html">Sweet Bakery</a>
-      <nav class="main-nav" id="main-nav" aria-label="Main">
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="contact.html" aria-current="page">Contact</a>
+    <div class="wrap bar">
+      <a class="logo" href="index.html">Sweet<span>Bakery</span></a>
+      <nav aria-label="Main">
+        <ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li><li><a href="cart.html">Cart <span class="badge" id="cart-count" hidden>0</span></a></li></ul>
       </nav>
-      <a class="cart-link sb-nav-cart" href="cart.html">Cart <span class="sb-count" hidden>0</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">&#9776;</button>
     </div>
   </header>
-  <div class="awning" aria-hidden="true"></div>
-
-  <main id="main" class="wrap page">
-    <div class="contact-grid">
-      <div>
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow center">Get in touch</p>
         <h1>We'd love to hear from you</h1>
-        <p class="lead">Questions, a custom cake or just want to say hello? Send us a message or stop by the bakery.</p>
-        <dl class="details">
-          <dt>Address</dt>
-          <dd>Bagdat Street No. 25, Kadikoy, Istanbul</dd>
-          <dt>Phone</dt>
-          <dd><a href="tel:+902120000000">+90 212 000 00 00</a></dd>
-          <dt>Email</dt>
-          <dd><a href="mailto:hello@sweetbakery.com">hello@sweetbakery.com</a></dd>
-          <dt>Opening hours</dt>
-          <dd>Monday to Friday: 07:00 – 20:00<br>Saturday: 08:00 – 21:00<br>Sunday: 08:00 – 18:00</dd>
-        </dl>
+        <p class="sub">Questions, custom cake ideas or just a hello.</p>
       </div>
-
-      <form class="form" id="contact-form">
-        <label>Name
-          <input type="text" name="name" autocomplete="name" required>
-        </label>
-        <label>Email address
-          <input type="email" name="email" autocomplete="email" required>
-        </label>
-        <label>Topic
-          <select name="topic">
-            <option>General question</option>
-            <option>Custom cake order</option>
-            <option>Catering and events</option>
-            <option>Feedback</option>
-          </select>
-        </label>
-        <label>Message
-          <textarea name="message" rows="5" required></textarea>
-        </label>
-        <button class="btn" type="submit">Send Message</button>
-        <p class="form-note" id="form-note" role="status" hidden>Your email app should open with your message ready to send. If it doesn't, write to <a href="mailto:hello@sweetbakery.com">hello@sweetbakery.com</a>.</p>
-      </form>
-    </div>
-
-    <iframe class="map" title="Map of Sweet Bakery in Kadıköy, Istanbul" loading="lazy"
-      src="https://www.openstreetmap.org/export/embed.html?bbox=29.0100%2C40.9830%2C29.0480%2C40.9990&amp;layer=mapnik&amp;marker=40.9906%2C29.0290"></iframe>
-    <p class="map-link"><a href="https://www.openstreetmap.org/?mlat=40.9906&amp;mlon=29.0290#map=15/40.9906/29.0290" target="_blank" rel="noopener noreferrer">View larger map</a></p>
+    </section>
+    <section class="section">
+      <div class="wrap grid g2">
+        <div class="card">
+          <h2 class="left">Visit us</h2>
+          <p>Example Street No. 1, Istanbul</p>
+          <p>Email: <a href="mailto:hello@sweetbakery.example">hello@sweetbakery.example</a></p>
+          <p>Instagram: <a href="https://www.instagram.com/sweetbakery.nazandnehir/" target="_blank" rel="noopener">@sweetbakery.nazandnehir</a></p>
+          <h2 class="left">Opening hours</h2>
+          <p>Mon &ndash; Fri: 07:00 &ndash; 20:00<br>Saturday: 08:00 &ndash; 21:00<br>Sunday: 08:00 &ndash; 18:00</p>
+        </div>
+        <form class="card" id="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="btn" type="submit">Send message</button>
+          <p id="status" class="msg" role="status"></p>
+        </form>
+      </div>
+    </section>
   </main>
-
   <footer class="site-footer">
-    <div class="footer-grid">
+    <div class="wrap foot-grid">
       <div>
-        <p class="footer-brand">Sweet Bakery</p>
+        <a class="logo" href="index.html">Sweet<span>Bakery</span></a>
         <p>Freshly baked cakes, pastries and cookies, made with love every day.</p>
+        <p><a class="ig" href="https://www.instagram.com/sweetbakery.nazandnehir/" target="_blank" rel="noopener">Instagram: @sweetbakery.nazandnehir</a></p>
       </div>
       <div>
-        <h2>Pages</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="products.html">Products</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="cart.html">Cart</a></li>
-        </ul>
+        <h4>Pages</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="cart.html">Cart</a></li><li><a href="contact.html">Contact</a></li></ul>
       </div>
       <div>
-        <h2>Opening hours</h2>
-        <dl class="hours">
-          <div><dt>Mon – Fri</dt><dd>07:00 – 20:00</dd></div>
-          <div><dt>Saturday</dt><dd>08:00 – 21:00</dd></div>
-          <div><dt>Sunday</dt><dd>08:00 – 18:00</dd></div>
-        </dl>
+        <h4>Opening Hours</h4>
+        <ul><li>Mon &ndash; Fri: 07:00 &ndash; 20:00</li><li>Saturday: 08:00 &ndash; 21:00</li><li>Sunday: 08:00 &ndash; 18:00</li></ul>
       </div>
     </div>
-    <p class="copyright">© 2026 Sweet Bakery. Created by Sahra Nehir Koç &amp; Meryem Naz Yayla.</p>
+    <p class="copy">&copy; 2026 Sweet Bakery. Created by Sahra Nehir Koç &amp; Meryem Naz Yayla</p>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
