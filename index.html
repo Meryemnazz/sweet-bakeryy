@@ -3,63 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sweet Bakery - freshly baked cakes, pastries, cookies and bread, made with love every morning.">
   <title>Sweet Bakery | Freshly Baked with Love</title>
+  <meta name="description" content="Sweet Bakery - freshly baked cakes, pastries, cookies and bread, made with love every morning.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%81%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a href="index.html" class="logo">Sweet<span>Bakery</span></a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
-      <label for="nav-toggle" class="nav-burger">&#9776;</label>
-      <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <div class="bar">
+      <a class="brand" href="index.html">Sweet Bakery</a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cart-link sb-nav-cart" href="cart.html">Cart <span class="sb-count" hidden>0</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">&#9776;</button>
+    </div>
   </header>
+  <div class="awning" aria-hidden="true"></div>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <div>
-          <span class="eyebrow">Handmade every morning</span>
-          <h1>Little bites of <em>happiness</em></h1>
-          <p>From soft croissants to dreamy layer cakes, every treat at Sweet Bakery is baked fresh with real butter, local ingredients and plenty of love.</p>
-          <div class="hero-actions">
-            <a href="products.html" class="btn">Shop Our Treats</a>
-            <a href="contact.html" class="btn btn-outline">Visit Us</a>
-          </div>
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <h1>Little bites of happiness</h1>
+        <p class="lead">From soft croissants to dreamy layer cakes, every treat at Sweet Bakery is baked fresh with real butter, local ingredients and plenty of love.</p>
+        <div class="hero-actions">
+          <a class="btn" href="products.html">Shop Our Treats</a>
+          <a class="btn btn-ghost" href="contact.html">Visit Us</a>
         </div>
-        <div class="hero-art" role="img" aria-label="A pink frosted cupcake">🧁</div>
+      </div>
+      <div class="hero-shelf" aria-hidden="true">
+        <div class="shelf-plate shelf-plate--big">🍰<span class="shelf-tag">Strawberry Cream Cake</span></div>
+        <div class="shelf-plate shelf-plate--mid">🥐<span class="shelf-tag">Butter Croissant</span></div>
+        <div class="shelf-plate shelf-plate--small">🍪<span class="shelf-tag">Cookies</span></div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-title">
-          <span class="eyebrow">Why Sweet Bakery</span>
-          <h2>Baked better, from the first bite</h2>
+    <section class="section section--white" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="why-title">Baked better, from the first bite</h2>
         </div>
-        <div class="grid grid-3">
-          <div class="card feature">
-            <div class="icon">🌾</div>
+        <div class="why-grid">
+          <div class="why-item">
+            <span class="why-icon" aria-hidden="true">🌾</span>
             <h3>Quality Ingredients</h3>
             <p>Real butter, fresh eggs and locally sourced flour. No shortcuts, ever.</p>
           </div>
-          <div class="card feature">
-            <div class="icon">🥐</div>
+          <div class="why-item">
+            <span class="why-icon" aria-hidden="true">🥐</span>
             <h3>Baked Fresh Daily</h3>
             <p>Our ovens start before sunrise so everything on the shelf is made today.</p>
           </div>
-          <div class="card feature">
-            <div class="icon">🎂</div>
+          <div class="why-item">
+            <span class="why-icon" aria-hidden="true">🎂</span>
             <h3>Custom Orders</h3>
             <p>Birthdays, weddings or just because. We design cakes around your story.</p>
           </div>
@@ -67,105 +70,110 @@
       </div>
     </section>
 
-    <section class="section" style="background: var(--pink-light);">
-      <div class="container">
-        <div class="section-title">
-          <span class="eyebrow">Customer favourites</span>
-          <h2>Most loved treats</h2>
+    <section class="section" aria-labelledby="fav-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="fav-title">Most loved treats</h2>
           <p>A little taste of what's waiting for you in the bakery.</p>
         </div>
-        <div class="grid grid-4">
-          <article class="card product">
-            <div class="product-img" role="img" aria-label="Strawberry cake">🍰</div>
+        <div class="products-grid">
+          <article class="product" data-category="cakes">
+            <div class="plate" aria-hidden="true">🍰</div>
             <div class="product-body">
-              <h3>Strawberry Cake</h3>
+              <h3>Strawberry Cream Cake</h3>
               <p>Vanilla sponge, fresh strawberries and whipped cream.</p>
-              <div class="product-foot"><span class="price">₺180</span></div>
             </div>
+            <div class="product-foot"><span class="price">₺180</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
           </article>
-          <article class="card product">
-            <div class="product-img" role="img" aria-label="Butter croissant">🥐</div>
+          <article class="product" data-category="pastries">
+            <div class="plate" aria-hidden="true">🥐</div>
             <div class="product-body">
               <h3>Butter Croissant</h3>
               <p>Flaky, golden layers baked fresh each morning.</p>
-              <div class="product-foot"><span class="price">₺45</span></div>
             </div>
+            <div class="product-foot"><span class="price">₺45</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
           </article>
-          <article class="card product">
-            <div class="product-img" role="img" aria-label="Chocolate chip cookies">🍪</div>
+          <article class="product" data-category="cookies">
+            <div class="plate" aria-hidden="true">🍪</div>
             <div class="product-body">
               <h3>Choco Chip Cookies</h3>
               <p>Crispy edges, soft centres and big chocolate chunks.</p>
-              <div class="product-foot"><span class="price">₺35</span></div>
             </div>
+            <div class="product-foot"><span class="price">₺35</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
           </article>
-          <article class="card product">
-            <div class="product-img" role="img" aria-label="Pink cupcake">🧁</div>
+          <article class="product" data-category="cakes">
+            <div class="plate" aria-hidden="true">🧁</div>
             <div class="product-body">
               <h3>Rose Cupcake</h3>
               <p>Soft vanilla cupcake with rose buttercream frosting.</p>
-              <div class="product-foot"><span class="price">₺55</span></div>
             </div>
+            <div class="product-foot"><span class="price">₺55</span><button class="btn btn-small" type="button" data-add-to-cart>Add to cart</button></div>
           </article>
         </div>
-        <p style="text-align:center; margin-top:2.5rem;"><a href="products.html" class="btn btn-outline">See All Products</a></p>
+        <p class="more-link"><a class="btn btn-ghost" href="products.html">See All Products</a></p>
       </div>
     </section>
 
-    <section class="section about">
-      <div class="container about-inner">
-        <div class="about-art" role="img" aria-label="Fresh bread">🍞</div>
+    <section class="section section--pistachio" aria-labelledby="story-title">
+      <div class="wrap story">
+        <h2 id="story-title">A family recipe book, opened to everyone</h2>
         <div>
-          <span class="eyebrow">Our story</span>
-          <h2>A family recipe book, opened to everyone</h2>
           <p>Sweet Bakery started with a simple idea: bring the warmth of a home kitchen to every neighbourhood. Today we still bake in small batches, using recipes passed down through our family and a few new ones we couldn't resist trying.</p>
           <p>Whether you stop by for a morning coffee and a pastry or order a cake for a special day, we want every visit to feel a little sweeter.</p>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-title">
-          <span class="eyebrow">Kind words</span>
-          <h2>What our customers say</h2>
+    <section class="section" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="reviews-title">What our customers say</h2>
         </div>
-        <div class="grid grid-3">
-          <div class="card quote">"The strawberry cake was the star of my birthday. Everyone asked where it was from!"<strong>Elif K.</strong></div>
-          <div class="card quote">"Best croissants in town. I stop by every morning on my way to work."<strong>Mert A.</strong></div>
-          <div class="card quote">"They made a custom cake for our wedding and it was perfect, inside and out."<strong>Zeynep &amp; Can</strong></div>
+        <div class="quotes">
+          <figure class="quote">
+            <blockquote><p>“The strawberry cake was the star of my birthday. Everyone asked where it was from!”</p></blockquote>
+            <figcaption>Elif K.</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>“Best croissants in town. I stop by every morning on my way to work.”</p></blockquote>
+            <figcaption>Mert A.</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>“They made a custom cake for our wedding and it was perfect, inside and out.”</p></blockquote>
+            <figcaption>Zeynep &amp; Can</figcaption>
+          </figure>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a href="index.html" class="logo" style="color:var(--white)">Sweet<span>Bakery</span></a>
-          <p>Freshly baked cakes, pastries and cookies, made with love every day.</p>
-        </div>
-        <div>
-          <h3>Pages</h3>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Opening Hours</h3>
-          <ul>
-            <li>Mon – Fri: 07:00 – 20:00</li>
-            <li>Saturday: 08:00 – 21:00</li>
-            <li>Sunday: 08:00 – 18:00</li>
-          </ul>
-        </div>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Sweet Bakery</p>
+        <p>Freshly baked cakes, pastries and cookies, made with love every day.</p>
       </div>
-      <p class="copyright">&copy; 2026 Sweet Bakery. Created by Sahra Nehir Koç &amp; Meryem Naz Yayla.</p>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Opening hours</h2>
+        <dl class="hours">
+          <div><dt>Mon – Fri</dt><dd>07:00 – 20:00</dd></div>
+          <div><dt>Saturday</dt><dd>08:00 – 21:00</dd></div>
+          <div><dt>Sunday</dt><dd>08:00 – 18:00</dd></div>
+        </dl>
+      </div>
     </div>
+    <p class="copyright">© 2026 Sweet Bakery. Created by Sahra Nehir Koç &amp; Meryem Naz Yayla.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | Sweet Bakery</title>
+  <meta name="description" content="Review your Sweet Bakery order.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%81%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">Sweet Bakery</a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cart-link sb-nav-cart" href="cart.html" aria-current="page">Cart <span class="sb-count" hidden>0</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">&#9776;</button>
+    </div>
+  </header>
+  <div class="awning" aria-hidden="true"></div>
+
+  <main id="main" class="wrap page">
+    <h1>Your cart</h1>
+    <div id="cart-root">
+      <noscript><p>Please turn on JavaScript to use the cart.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Sweet Bakery</p>
+        <p>Freshly baked cakes, pastries and cookies, made with love every day.</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Opening hours</h2>
+        <dl class="hours">
+          <div><dt>Mon – Fri</dt><dd>07:00 – 20:00</dd></div>
+          <div><dt>Saturday</dt><dd>08:00 – 21:00</dd></div>
+          <div><dt>Sunday</dt><dd>08:00 – 18:00</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Sweet Bakery. Created by Sahra Nehir Koç &amp; Meryem Naz Yayla.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
